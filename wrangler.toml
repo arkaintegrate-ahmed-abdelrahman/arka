@@ -1,0 +1,10 @@
+name = "arka-next-worker"
+main = ".vercel/output/static/_worker.js"
+compatibility_date = "2025-09-24"
+compatibility_flags = ["nodejs_compat"]
+
+assets = { directory = ".vercel/output/static", binding = "ASSETS" }
+
+[[r2_buckets]]
+binding = "NEXT_INC_CACHE_R2_BUCKET"  # الاسم المطلوب
+bucket_name = "next-inc-cache"        # اسم البكت اللي أنشأته

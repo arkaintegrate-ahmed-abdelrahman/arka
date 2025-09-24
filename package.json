@@ -7,8 +7,8 @@
     "dev-2": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint" ,
-		"preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "lint": "next lint",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
@@ -27,6 +27,7 @@
     "yup": "^1.6.1"
   },
   "devDependencies": {
+    "@cloudflare/next-on-pages": "^1.13.16",
     "@tailwindcss/postcss": "^4",
     "autoprefixer": "^10.4.21",
     "postcss": "^8.5.3",
